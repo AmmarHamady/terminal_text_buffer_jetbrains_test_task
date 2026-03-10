@@ -1,0 +1,4 @@
+package terminalTextBuffer
+
+class Cursor {
+}
